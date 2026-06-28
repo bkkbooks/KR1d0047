@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR1d0047/v1
+canonical_location: https://kanripo.org/bkk/KR1d0047/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 儀禮釋宮增注
+  date: '2015-08-24 22:09:38.007725'
+  source:
+    repository: kanripo
+    path: KR1d0047
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR1d0047_000.yaml, hash: 'sha256:0d1a7f7278e377eadbae716f7b7ab42b102c6cfe4917338097aceadcdc6b7d96'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1d0047_000.markers.yaml, hash: 'sha256:bb9d056a266ddbc4b32adbe2118ae7a0fae3fca82e10f96c7b65ac0f2d1678e1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1d0047_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 762
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR1d0047_WYG_000-4a
+    span:
+    - body
+    - 762
+    - 10888
+  label: 儀禮釋宫增注
+  type: section
+  level: 1
+hash: sha256:b9735cfc26bdc6e759084de66d1f947e5ea93036b856b13dcebac9d54e011bf9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
