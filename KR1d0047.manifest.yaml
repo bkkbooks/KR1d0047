@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR1d0047_000.yaml, hash: 'sha256:0d1a7f7278e377eadbae716f7b7ab42b102c6cfe4917338097aceadcdc6b7d96'}
+  - {seq: 0, filename: KR1d0047_000.yaml, hash: 'sha256:005401a111e9c4bb08f3a6aa45a9f2f8dd7c2a11344e44a5132659ae5f50ecb8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1d0047_000.markers.yaml, hash: 'sha256:bb9d056a266ddbc4b32adbe2118ae7a0fae3fca82e10f96c7b65ac0f2d1678e1'}
+  - {seq: 0, role: markers, filename: assets/KR1d0047_000.markers.yaml, hash: 'sha256:fb51e942bc6643acacd5813ee79a6d4ab8bc4b63dc4dcc19cd59d0038356b740'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,7 +44,4 @@ table_of_contents:
   label: 儀禮釋宫增注
   type: section
   level: 1
-hash: sha256:b9735cfc26bdc6e759084de66d1f947e5ea93036b856b13dcebac9d54e011bf9
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d9f2e5d19b8ebd7e085d3ef9b4470f744a8c1cd1b6bb6e2fa805dea127285bb6
