@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1d0047/v1
 canonical_location: https://kanripo.org/bkk/KR1d0047/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 儀禮釋宮增注
   date: '2015-08-24 22:09:38.007725'
@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR1d0047_000.yaml, hash: 'sha256:005401a111e9c4bb08f3a6aa45a9f2f8dd7c2a11344e44a5132659ae5f50ecb8'}
+  - {seq: 0, filename: KR1d0047_000.yaml, hash: 'sha256:a1ac343e4d06421fbeb1197c570d05ca70ec4439dddff410c052e5e447f808dd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1d0047_000.markers.yaml, hash: 'sha256:fb51e942bc6643acacd5813ee79a6d4ab8bc4b63dc4dcc19cd59d0038356b740'}
+  - {seq: 0, role: markers, filename: assets/KR1d0047_000.markers.yaml, hash: 'sha256:bd066a0266b19e24c447c9ee4caecc78539b79b6ce99ff163b728a430b104ca2'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,4 +44,7 @@ table_of_contents:
   label: 儀禮釋宫增注
   type: section
   level: 1
-hash: sha256:d9f2e5d19b8ebd7e085d3ef9b4470f744a8c1cd1b6bb6e2fa805dea127285bb6
+hash: sha256:6a2bf2d885535b56f39c67bface362deb8519e4f3d388b0c00094c3b30a79d5c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
