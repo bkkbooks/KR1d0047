@@ -22,7 +22,7 @@ assets:
   parts:
   - {seq: 0, filename: KR1d0047_000.yaml, hash: 'sha256:a1ac343e4d06421fbeb1197c570d05ca70ec4439dddff410c052e5e447f808dd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1d0047_000.markers.yaml, hash: 'sha256:bd066a0266b19e24c447c9ee4caecc78539b79b6ce99ff163b728a430b104ca2'}
+  - {seq: 0, role: markers, filename: assets/KR1d0047_000.markers.yaml, hash: 'sha256:8e223b819124cd9f9a6fb3cf6c67341297b5994adad1175ff40b9495ed41db13'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,7 +44,7 @@ table_of_contents:
   label: 儀禮釋宫增注
   type: section
   level: 1
-hash: sha256:6a2bf2d885535b56f39c67bface362deb8519e4f3d388b0c00094c3b30a79d5c
+hash: sha256:53f141742a96d08802155c9ed8981d70e04c868179a9fe6dd60c103043aa26c4
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
